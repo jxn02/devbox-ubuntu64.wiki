@@ -85,6 +85,8 @@ end
 <% end -%>
 ```
 ##### Création de l'utilisateur : 
+
+On crée l'utilisateur automatiquement lorsqu'on lui affecte les privilèges. Il n'y a pas de mot de passe pour l'utilisateur créée.
 ``` 
 GRANT ALL PRIVILEGES ON *.* TO '<%= @username %>'@'localhost';
 FLUSH PRIVILEGES;
@@ -97,16 +99,3 @@ Pour se connecter à la base de données en root :
 Si l'on souhaite se connecter via l'utilisateur défini dans le __"config.yml"__ : 
 
 >mysql -u (nom_utilisateur);
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-```
-#!ruby
-define('test', TEST);
-```
