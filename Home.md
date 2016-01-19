@@ -4,7 +4,7 @@
 
 1. Installation Windows
 
-    1.1. [Prérequis](installation/prerequis.md)
+    1.1. [Prérequis](prerequis.md)
 
     1.2. [Installation vagrant](installation/vagrant.md)
 
