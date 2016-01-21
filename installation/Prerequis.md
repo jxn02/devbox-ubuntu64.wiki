@@ -1,2 +1,1 @@
-#include "../header.md"
-*Prérequis
+# Prérequis

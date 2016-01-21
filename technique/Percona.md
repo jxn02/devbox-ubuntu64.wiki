@@ -4,7 +4,7 @@ __Percona Server__ est un logiciel gratuit, compatible, amélioré, drop-in open
 
 _Plus d'info sur le site de [Percona](https://www.percona.com/)._
 
-## <u>Configuration
+## Configuration
 Afin de configurer les bases de données de la VM, il faut choisir le/les nom(s) des BDDs à créer,  dans le fichier **"config.yml"**.
 
 Ce fichier se trouve à la racine de la box, ensuite il faut saisir :
